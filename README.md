@@ -1,4 +1,4 @@
-# Hi 👋, I'm  David B
+# Hi 👋, I'm  David Bassey
 
 ### Data Engineer bridging AI, Cloud, and Sustainable Design
 
